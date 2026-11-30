@@ -251,3 +251,40 @@ body.public-site{background:#050504 url('assets/gold-sparkle-background.png') ce
 .portrait>.room{top:auto;left:auto;bottom:14px;right:14px}
 .gallery-stage>.room{top:auto;bottom:12px;left:50%;right:auto;transform:translateX(-50%)}
 @media(max-width:520px){.portrait>.room{bottom:8px;right:8px}.directory .room{top:auto;left:auto;bottom:10px;right:10px}}
+
+/* ===== unification pass (2026-12-01): one rule set for photos, type, spacing ===== */
+/* photos: same frame + same crop anchor everywhere */
+.portrait,.directory-card .portrait,.profile .portrait{aspect-ratio:4/5}
+.portrait .profile-photo,.directory-card .profile-photo{object-position:center 22%}
+.blog-art{aspect-ratio:3/2}
+.blog-art img{object-position:center 30%}
+.gallery-slide{aspect-ratio:4/5}
+.gallery-slide img{object-fit:cover;object-position:center 20%}
+/* type scale */
+.page-title h1{font-size:30px}
+.profile h1{font-size:32px}
+.article h1{font-size:27px}
+.name-row h3,.directory-card h2{font-size:21px}
+.time{font-size:14px}
+.status{font-size:13px}
+.blog-meta{font-size:13px}
+.blog-card h3{font-size:17px}
+.room{font-size:13px}
+.directory-intro{font-size:15px}
+.price-row strong{font-size:24px}
+.card .button{font-size:14px}
+/* spacing rhythm */
+.wrap{padding-top:44px;padding-bottom:44px}
+.grid{gap:20px}
+.blog-grid{gap:20px}
+.card-body{padding:16px}
+.section-head{margin-bottom:24px}
+.tabs button{padding:9px 22px;font-size:14px}
+@media(max-width:520px){
+  .wrap{padding-top:30px;padding-bottom:30px}
+  .grid{gap:12px}
+  .blog-grid{gap:14px}
+  .card-body{padding:14px}
+  .page-title h1{font-size:26px}
+  .profile h1{font-size:28px}
+}
