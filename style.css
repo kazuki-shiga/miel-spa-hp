@@ -246,3 +246,8 @@ body.public-site{background:#050504 url('assets/gold-sparkle-background.png') ce
 .blog-article .article-body{white-space:normal}
 .blog-article .article-body a{text-decoration:underline;text-underline-offset:.2em}
 .blog-article .article-body img{max-height:720px;object-fit:contain}
+
+/* room badge position fix (2026-12-01): move off the face, top-left -> bottom-right */
+.portrait>.room{top:auto;left:auto;bottom:14px;right:14px}
+.gallery-stage>.room{top:auto;bottom:12px;left:50%;right:auto;transform:translateX(-50%)}
+@media(max-width:520px){.portrait>.room{bottom:8px;right:8px}.directory .room{top:auto;left:auto;bottom:10px;right:10px}}
