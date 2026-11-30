@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MIEL SPA｜草津・大津 メンズエステ</title>
+<meta name="description" content="滋賀・草津と大津のメンズエステ MIEL SPA。出勤情報・セラピスト・料金・ブログ。営業時間10:00〜翌5:00（受付〜翌3:30）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0b09; --bg2:#14110d; --card:#1a1712; --card2:#211c15;
+  --gold:#c9a45c; --gold2:#e8cf8f; --line:#3a3226;
+  --text:#f2ead9; --muted:#b8ab90; --accent:#8f7a45;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Noto Sans JP",sans-serif;font-size:15px;line-height:1.7;padding-bottom:76px}
+a{color:var(--gold2);text-decoration:none}
+img{display:block;max-width:100%}
+h1,h2,h3,.serif{font-family:"Noto Serif JP","Cormorant Garamond",serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,11,9,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd-in{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:"Cormorant Garamond",serif;font-size:26px;letter-spacing:.35em;color:var(--gold2)}
+.logo small{display:block;font-family:"Noto Sans JP",sans-serif;font-size:9px;letter-spacing:.3em;color:var(--muted)}
+nav.main{display:flex;gap:2px;flex-wrap:wrap}
+nav.main a{color:var(--text);font-size:12.5px;padding:7px 9px;border-radius:6px}
+nav.main a.on,nav.main a:hover{background:var(--card2);color:var(--gold2)}
+@media(max-width:640px){nav.main a{font-size:11.5px;padding:6px 6px}.logo{font-size:21px}}
+/* hero */
+.hero{padding:44px 16px 30px;text-align:center;background:radial-gradient(ellipse at 50% -20%,#2b2113 0%,var(--bg) 60%)}
+.hero .en{font-family:"Cormorant Garamond",serif;letter-spacing:.5em;color:var(--gold);font-size:13px}
+.hero h1{font-size:34px;letter-spacing:.18em;margin:8px 0 4px;color:var(--gold2)}
+.hero p{color:var(--muted);font-size:13px}
+.hero .hours{margin-top:14px;display:inline-block;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:12.5px;color:var(--text);background:var(--card)}
+/* sections */
+section{padding:26px 0 6px}
+.sec-ttl{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.sec-ttl h2{font-size:20px;color:var(--gold2);letter-spacing:.08em}
+.sec-ttl .en{font-family:"Cormorant Garamond",serif;color:var(--accent);letter-spacing:.3em;font-size:11px}
+.sec-ttl a{margin-left:auto;font-size:12px}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.tcard .ph{aspect-ratio:3/3.4;background:#241e14;overflow:hidden}
+.tcard .ph img{width:100%;height:100%;object-fit:cover}
+.tcard .bd{padding:10px 12px 12px}
+.tcard .nm{font-family:"Noto Serif JP",serif;font-size:17px;color:var(--text)}
+.tcard .meta{font-size:11.5px;color:var(--muted)}
+.tcard .tm{margin-top:5px;font-size:12px;color:var(--gold2)}
+.badge{display:inline-block;font-size:10px;background:var(--gold);color:#171307;border-radius:4px;padding:1px 6px;margin-left:6px;vertical-align:2px;font-weight:700}
+.badge.room{background:transparent;border:1px solid var(--accent);color:var(--gold2);font-weight:400}
+/* blog cards */
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.bcard{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.bcard .ph{aspect-ratio:4/3;background:#241e14;overflow:hidden}
+.bcard .ph img{width:100%;height:100%;object-fit:cover}
+.bcard .bd{padding:9px 11px 11px}
+.bcard .tt{font-size:13.5px;line-height:1.5;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.bcard .mt{font-size:11px;color:var(--muted);margin-top:4px}
+/* price */
+.price-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.price-box h3{color:var(--gold2);font-size:16px;margin-bottom:8px}
+.prow{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px dashed #2e2718;font-size:14px}
+.prow:last-child{border-bottom:none}
+.prow .fee{color:var(--gold2);font-family:"Noto Serif JP",serif}
+/* schedule */
+.daytabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.daytabs button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;cursor:pointer;font-family:inherit}
+.daytabs button.on{background:var(--gold);color:#171307;font-weight:700;border-color:var(--gold)}
+.srow{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:9px;align-items:center}
+.srow .ph{width:58px;height:66px;border-radius:8px;overflow:hidden;flex:none;background:#241e14}
+.srow .ph img{width:100%;height:100%;object-fit:cover}
+.srow .nm{font-family:"Noto Serif JP",serif;font-size:16px}
+.srow .tm{color:var(--gold2);font-size:13px}
+/* detail */
+.detail-ph{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin-bottom:14px}
+.detail-ph img{border-radius:10px;aspect-ratio:3/3.4;object-fit:cover;width:100%}
+.ptable{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.ptable th,.ptable td{padding:9px 12px;font-size:13.5px;border-bottom:1px solid #2a2417;text-align:left}
+.ptable th{width:32%;color:var(--muted);font-weight:500;background:var(--card2)}
+.ptable tr:last-child th,.ptable tr:last-child td{border-bottom:none}
+.comment{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;font-size:13.5px}
+.comment p{margin-bottom:8px}
+/* article */
+.article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px}
+.article .body{font-size:14.5px}
+.article .body p{margin-bottom:10px}
+.article .body img{border-radius:10px;margin:10px auto}
+.backlink{display:inline-block;margin:12px 0;font-size:13px}
+/* notice / policy */
+.notice{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.notice h3{color:var(--gold2);font-size:15px;margin-bottom:6px}
+.notice .dt{font-size:12.5px}
+.notice .dt p{margin-bottom:6px}
+.policy-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px}
+.policy-box p{margin-bottom:8px}
+/* buttons */
+.btn{display:inline-block;border-radius:999px;padding:11px 22px;font-size:14px;font-weight:700;text-align:center}
+.btn-gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#171307}
+.btn-line{background:#06c755;color:#fff}
+.btn-ghost{border:1px solid var(--accent);color:var(--gold2)}
+.more-btn{display:block;margin:16px auto 4px;background:var(--card2);color:var(--gold2);border:1px solid var(--line);border-radius:999px;padding:10px 30px;font-size:13.5px;cursor:pointer;font-family:inherit}
+select.filter{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:13px;font-family:inherit;margin-bottom:12px}
+/* fixed bar */
+.fixbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(16,13,10,.96);border-top:1px solid var(--line);display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.fixbar a{flex:1;border-radius:10px;padding:12px 0;text-align:center;font-weight:700;font-size:15px}
+.fixbar .tel{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#171307}
+.fixbar .line{background:#06c755;color:#fff}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 16px 30px;text-align:center;color:var(--muted);font-size:12px}
+footer .flogo{font-family:"Cormorant Garamond",serif;font-size:20px;letter-spacing:.35em;color:var(--gold2);margin-bottom:6px}
+.loading{text-align:center;color:var(--muted);padding:40px 0;font-size:13px}
+.mapbox{border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-bottom:8px}
+.mapbox iframe{width:100%;height:260px;border:0;display:block}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd-in">
+    <a href="#/" class="logo">MIEL SPA<small>草津・大津 メンズエステ</small></a>
+    <nav class="main" id="mainnav">
+      <a href="#/" data-nav="home">ホーム</a>
+      <a href="#/schedule" data-nav="schedule">出勤</a>
+      <a href="#/therapists" data-nav="therapists">セラピスト</a>
+      <a href="#/price" data-nav="price">料金</a>
+      <a href="#/blog" data-nav="blog">ブログ</a>
+      <a href="#/access" data-nav="access">アクセス</a>
+      <a href="#/recruit" data-nav="recruit">求人</a>
+    </nav>
+  </div>
+</header>
+<main id="app"><div class="wrap"><p class="loading">読み込み中…</p></div></main>
+<footer>
+  <div class="flogo">MIEL SPA</div>
+  <p>草津ルーム／大津ルーム　営業時間 10:00〜翌5:00（受付 〜翌3:30）</p>
+  <p>ご予約・お問い合わせ：<a href="tel:07055386706">070-5538-6706</a>／<a href="https://lin.ee/sqiyl3R" target="_blank" rel="noopener">公式LINE</a></p>
+  <p style="margin-top:8px"><a href="#/policy">利用規約・ポリシー</a></p>
+</footer>
+<div class="fixbar">
+  <a class="tel" href="tel:07055386706">📞 電話で予約</a>
+  <a class="line" id="fixline" href="#" target="_blank" rel="noopener">LINEで予約</a>
+</div>
+<script src="https://3days-cms-bucket-prod.s3.ap-northeast-1.amazonaws.com/cms-content/1052/js/data.js"></script>
+<script>
+"use strict";
+const BLOG_URL="https://kazuki-shiga.github.io/miel-spa-blog/blog.json";
+const LINE_ID="@532kabka";
+const app=document.getElementById("app");
+const D=window.shopData||null;
+let blogCache=null;
+
+function lineUrl(extra){
+  let text="予約希望です\n店舗：\n日時：\nコース：\nセラピスト：";
+  if(extra) text="予約希望です\n店舗：\n日時：\nコース：\nセラピスト："+extra;
+  return "https://line.me/R/oaMessage/"+LINE_ID+"/?text="+encodeURIComponent(text);
+}
+document.getElementById("fixline").href=lineUrl("");
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function jstToday(){const n=new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Tokyo"}));return n}
+function fmtDate(dt){return dt.getFullYear()+"/"+(dt.getMonth()+1)+"/"+dt.getDate()}
+function addDays(dt,n){const d=new Date(dt);d.setDate(d.getDate()+n);return d}
+const WD=["日","月","火","水","木","金","土"];
+function dayLabel(dt){return (dt.getMonth()+1)+"/"+dt.getDate()+"（"+WD[dt.getDay()]+"）"}
+function timeLabel(s){
+  if(!s) return "";
+  const [st,en]=s; let e=en;
+  const sh=parseInt(st.split(":")[0],10), eh=parseInt(en.split(":")[0],10);
+  if(eh<sh||eh<10) e="翌"+en;
+  return st+"〜"+e;
+}
+function therapistById(id){return (D.therapists||[]).find(t=>String(t.id)===String(id))}
+function schedulesOn(dateStr){
+  return (D.schedules||[]).filter(s=>s.workDate===dateStr&&s.scheduleType==="出勤")
+    .sort((a,b)=>a.startTime.localeCompare(b.startTime));
+}
+function tagsOf(t){
+  let tags=t.tags||[];
+  if(typeof tags==="string") tags=tags.split(/[、,]/).map(x=>x.trim()).filter(Boolean);
+  return tags;
+}
+function tCard(t,sched){
+  const tags=tagsOf(t).map(x=>'<span class="badge">'+esc(x)+"</span>").join("");
+  const tm=sched?'<div class="tm">'+esc(timeLabel([sched.startTime,sched.endTime]))+'<span class="badge room">'+esc(sched.roomName.replace("ルーム",""))+"</span></div>":"";
+  return '<a href="#/therapist/'+t.id+'"><div class="tcard"><div class="ph">'+(t.img1?'<img src="'+esc(t.img1)+'" alt="'+esc(t.therapistName)+'" loading="lazy">':"")+'</div><div class="bd"><div class="nm">'+esc(t.therapistName)+tags+'</div><div class="meta">'+(t.age?esc(t.age)+"歳":"")+(t.height?" ・ "+esc(t.height)+"cm":"")+"</div>"+tm+"</div></div></a>";
+}
+function setNav(key){
+  document.querySelectorAll("#mainnav a").forEach(a=>a.classList.toggle("on",a.dataset.nav===key));
+}
+function needData(){
+  if(!D){app.innerHTML='<div class="wrap"><p class="loading">データを読み込めませんでした。時間をおいて再度お開きください。</p></div>';return true}
+  return false;
+}
+
+async function loadBlog(){
+  if(blogCache) return blogCache;
+  const r=await fetch(BLOG_URL); blogCache=await r.json(); return blogCache;
+}
+function bCard(p){
+  return '<a href="#/article/'+p.id+'"><div class="bcard"><div class="ph">'+(p.photo1?'<img src="'+esc(p.photo1)+'" alt="" loading="lazy">':"")+'</div><div class="bd"><div class="tt">'+esc(p.title)+'</div><div class="mt">'+esc(p.therapistName)+" ・ "+esc(String(p.postedAt||"").slice(0,10).replace(/-/g,"/"))+"</div></div></div></a>";
+}
+
+async function viewHome(){
+  setNav("home");
+  const today=fmtDate(jstToday());
+  const todays=schedulesOn(today);
+  let h='<div class="hero"><div class="en">MEN\'S ESTHETIC</div><h1>MIEL SPA</h1><p>草津・大津のメンズエステ</p><div class="hours">営業時間 10:00〜翌5:00（受付 〜翌3:30）</div></div><div class="wrap">';
+  h+='<section><div class="sec-ttl"><h2>本日の出勤</h2><span class="en">TODAY</span><a href="#/schedule">週間スケジュール →</a></div>';
+  if(todays.length){
+    h+='<div class="grid">'+todays.map(s=>{const t=therapistById(s.therapistId);return t?tCard(t,s):""}).join("")+"</div>";
+  }else{
+    h+='<p class="loading">本日の出勤情報は準備中です</p>';
+  }
+  h+="</section>";
+  const notices=(D.notices||[]).slice(0,2);
+  if(notices.length){
+    h+='<section><div class="sec-ttl"><h2>お知らせ</h2><span class="en">NEWS</span></div>';
+    h+=notices.map(n=>'<div class="notice"><h3>'+esc(n.title)+'</h3><div class="dt">'+(n.detail||"")+"</div></div>").join("");
+    h+="</section>";
+  }
+  h+='<section><div class="sec-ttl"><h2>最新ブログ</h2><span class="en">BLOG</span><a href="#/blog">ブログ一覧 →</a></div><div class="bgrid" id="homeblog"><p class="loading">読み込み中…</p></div></section>';
+  h+="</div>";
+  app.innerHTML=h;
+  try{const posts=await loadBlog();const el=document.getElementById("homeblog");if(el)el.innerHTML=posts.slice(0,3).map(bCard).join("");}
+  catch(e){const el=document.getElementById("homeblog");if(el)el.innerHTML='<p class="loading">ブログを読み込めませんでした</p>'}
+}
+
+function viewTherapists(){
+  setNav("therapists");
+  const today=fmtDate(jstToday());
+  const onToday={}; schedulesOn(today).forEach(s=>onToday[String(s.therapistId)]=s);
+  const list=(D.therapists||[]).slice().sort((a,b)=>(onToday[String(b.id)]?1:0)-(onToday[String(a.id)]?1:0));
+  app.innerHTML='<div class="wrap"><section><div class="sec-ttl"><h2>セラピスト</h2><span class="en">THERAPIST</span></div><div class="grid">'
+    +list.map(t=>tCard(t,onToday[String(t.id)])).join("")+"</div></section></div>";
+}
+
+function viewTherapist(id){
+  setNav("therapists");
+  const t=therapistById(id);
+  if(!t){app.innerHTML='<div class="wrap"><p class="loading">セラピストが見つかりませんでした</p></div>';return}
+  const imgs=[t.img1,t.img2,t.img3,t.img4,t.img5,t.img6].filter(Boolean);
+  const tags=tagsOf(t).map(x=>'<span class="badge">'+esc(x)+"</span>").join("");
+  let h='<div class="wrap"><section><div class="sec-ttl"><h2>'+esc(t.therapistName)+tags+'</h2><span class="en">PROFILE</span></div>';
+  if(imgs.length)h+='<div class="detail-ph">'+imgs.map(u=>'<img src="'+esc(u)+'" alt="'+esc(t.therapistName)+'" loading="lazy">').join("")+"</div>";
+  h+='<table class="ptable">'
+    +(t.age?'<tr><th>年齢</th><td>'+esc(t.age)+"歳</td></tr>":"")
+    +(t.height?'<tr><th>身長</th><td>'+esc(t.height)+"cm</td></tr>":"")
+    +(t.threeSize?'<tr><th>スリーサイズ</th><td>'+esc(t.threeSize)+"</td></tr>":"")
+    +(t.bloodType?'<tr><th>血液型</th><td>'+esc(t.bloodType)+"型</td></tr>":"")
+    +(t.goodAt?'<tr><th>得意な施術</th><td>'+esc(t.goodAt)+"</td></tr>":"")
+    +"</table>";
+  if(t.comment)h+='<div style="height:12px"></div><div class="comment">'+t.comment+"</div>";
+  const days=[];const base=jstToday();
+  for(let i=0;i<7;i++){const dt=addDays(base,i);const ds=fmtDate(dt);const ss=schedulesOn(ds).filter(s=>String(s.therapistId)===String(t.id));if(ss.length)days.push({dt,ss})}
+  h+='<section><div class="sec-ttl"><h2>出勤予定</h2><span class="en">SCHEDULE</span></div>';
+  if(days.length){
+    h+=days.map(d=>d.ss.map(s=>'<div class="srow"><div><div class="nm">'+dayLabel(d.dt)+'</div><div class="tm">'+esc(timeLabel([s.startTime,s.endTime]))+" ・ "+esc(s.roomName)+"</div></div></div>").join("")).join("");
+  }else h+='<p class="loading">直近の出勤予定は準備中です</p>';
+  h+="</section>";
+  h+='<div style="text-align:center;padding:10px 0 4px"><a class="btn btn-line" target="_blank" rel="noopener" href="'+lineUrl(t.therapistName)+'">LINEで '+esc(t.therapistName)+" を予約</a></div>";
+  if(t.xUrl)h+='<p style="text-align:center;font-size:12.5px;margin-top:8px"><a href="'+esc(t.xUrl)+'" target="_blank" rel="noopener">本人のSNSはこちら</a></p>';
+  h+='<a class="backlink" href="#/therapists">← セラピスト一覧へ戻る</a></section></div>';
+  app.innerHTML=h;
+}
+
+let schedOffset=0;
+function viewSchedule(){
+  setNav("schedule");
+  const base=jstToday();
+  let tabs="";for(let i=0;i<7;i++){const dt=addDays(base,i);tabs+='<button data-off="'+i+'" class="'+(i===schedOffset?"on":"")+'">'+dayLabel(dt)+"</button>"}
+  const dt=addDays(base,schedOffset);const ss=schedulesOn(fmtDate(dt));
+  let h='<div class="wrap"><section><div class="sec-ttl"><h2>出勤スケジュール</h2><span class="en">SCHEDULE</span></div><div class="daytabs">'+tabs+"</div>";
+  if(ss.length){
+    h+=ss.map(s=>{const t=therapistById(s.therapistId);return '<a href="#/therapist/'+s.therapistId+'"><div class="srow"><div class="ph">'+(t&&t.img1?'<img src="'+esc(t.img1)+'" alt="" loading="lazy">':"")+'</div><div><div class="nm">'+esc(s.therapistName)+'</div><div class="tm">'+esc(timeLabel([s.startTime,s.endTime]))+" ・ "+esc(s.roomName)+"</div></div></div></a>"}).join("");
+  }else h+='<p class="loading">この日の出勤情報は準備中です</p>';
+  h+="</section></div>";
+  app.innerHTML=h;
+  app.querySelectorAll(".daytabs button").forEach(b=>b.addEventListener("click",()=>{schedOffset=parseInt(b.dataset.off,10);viewSchedule()}));
+}
+
+function viewPrice(){
+  setNav("price");
+  let h='<div class="wrap"><section><div class="sec-ttl"><h2>料金</h2><span class="en">PRICE</span></div>';
+  (D.courses||[]).forEach(c=>{
+    h+='<div class="price-box"><h3>'+esc(c.title)+"</h3>"+(c.menu||[]).map(m=>'<div class="prow"><span>'+esc(m.title)+'</span><span class="fee">¥'+esc(m.fee.replace(/yen/gi,"").trim())+"</span></div>").join("")+"</div>";
+  });
+  h+='<p style="font-size:12.5px;color:var(--muted)">※ 表示は税込です。お支払いは現金のみとなります。<br>※ 当店はリラクゼーションを目的としたメンズエステです。風俗行為・性的サービスは一切行っておりません。</p>';
+  h+="</section></div>";
+  app.innerHTML=h;
+}
+
+let blogShown=30, blogFilter="";
+async function viewBlog(){
+  setNav("blog");
+  app.innerHTML='<div class="wrap"><section><div class="sec-ttl"><h2>ブログ</h2><span class="en">BLOG</span></div><p class="loading">読み込み中…</p></section></div>';
+  let posts; try{posts=await loadBlog()}catch(e){app.querySelector(".loading").textContent="ブログを読み込めませんでした";return}
+  const names=[...new Set(posts.map(p=>p.therapistName))];
+  const filtered=blogFilter?posts.filter(p=>p.therapistName===blogFilter):posts;
+  const shown=filtered.slice(0,blogShown);
+  let h='<div class="wrap"><section><div class="sec-ttl"><h2>ブログ</h2><span class="en">BLOG</span></div>';
+  h+='<select class="filter" id="bfilter"><option value="">全員</option>'+names.map(n=>'<option value="'+esc(n)+'"'+(n===blogFilter?" selected":"")+">"+esc(n)+"</option>").join("")+"</select>";
+  h+='<p style="font-size:12px;color:var(--muted);margin-bottom:10px">'+filtered.length+"件中 "+shown.length+"件を表示</p>";
+  h+='<div class="bgrid">'+shown.map(bCard).join("")+"</div>";
+  if(filtered.length>blogShown)h+='<button class="more-btn" id="bmore">もっと見る</button>';
+  h+="</section></div>";
+  app.innerHTML=h;
+  document.getElementById("bfilter").addEventListener("change",e=>{blogFilter=e.target.value;blogShown=30;viewBlog()});
+  const mb=document.getElementById("bmore"); if(mb)mb.addEventListener("click",()=>{blogShown+=30;viewBlog()});
+}
+
+async function viewArticle(id){
+  setNav("blog");
+  app.innerHTML='<div class="wrap"><section><p class="loading">読み込み中…</p></section></div>';
+  let posts; try{posts=await loadBlog()}catch(e){app.querySelector(".loading").textContent="記事を読み込めませんでした";return}
+  const p=posts.find(x=>String(x.id)===String(id));
+  if(!p){app.innerHTML='<div class="wrap"><p class="loading">記事が見つかりませんでした</p></div>';return}
+  app.innerHTML='<div class="wrap"><section><a class="backlink" href="#/blog">← ブログ一覧へ戻る</a><div class="article"><div class="sec-ttl"><h2>'+esc(p.title)+'</h2></div><p style="font-size:12.5px;color:var(--muted);margin-bottom:12px">'+esc(p.therapistName)+" ・ "+esc(String(p.postedAt||"").slice(0,10).replace(/-/g,"/"))+'</p><div class="body">'+(p.content||"")+'</div></div><a class="backlink" href="#/blog">← ブログ一覧へ戻る</a></section></div>';
+}
+
+function viewAccess(){
+  setNav("access");
+  let h='<div class="wrap"><section><div class="sec-ttl"><h2>アクセス</h2><span class="en">ACCESS</span></div>';
+  (D.rooms||[]).forEach(r=>{
+    h+='<div class="price-box"><h3>'+esc(r.name)+"</h3>";
+    if(r.mapUrl&&r.mapUrl.indexOf("google.com/maps/embed")>=0)h+='<div class="mapbox"><iframe src="'+esc(r.mapUrl)+'" loading="lazy" title="'+esc(r.name)+'の地図"></iframe></div>';
+    else if(r.mapUrl)h+='<p><a class="btn btn-ghost" href="'+esc(r.mapUrl)+'" target="_blank" rel="noopener">Googleマップで開く</a></p>';
+    h+='<p style="font-size:12.5px;color:var(--muted);margin-top:6px">※ 詳しい場所はご予約時にご案内いたします。お車の方は近隣のコインパーキングをご利用ください。</p></div>';
+  });
+  h+="</section></div>";
+  app.innerHTML=h;
+}
+
+function viewRecruit(){
+  setNav("recruit");
+  app.innerHTML='<div class="wrap"><section><div class="sec-ttl"><h2>求人</h2><span class="en">RECRUIT</span></div>'
+  +'<div class="notice"><h3>セラピスト募集中</h3><div class="dt"><p>MIEL SPAでは、草津・大津の両ルームでセラピストを募集しています。未経験の方も歓迎です。勤務時間や条件の詳細は、公式LINEまたはお電話でお気軽にお問い合わせください。</p></div></div>'
+  +'<div style="text-align:center;padding:8px 0"><a class="btn btn-line" target="_blank" rel="noopener" href="'+lineUrl("")+'">LINEで問い合わせる</a>　<a class="btn btn-gold" href="tel:07055386706">電話する</a></div>'
+  +"</section></div>";
+}
+
+function viewPolicy(){
+  setNav("");
+  app.innerHTML='<div class="wrap"><section><div class="sec-ttl"><h2>利用規約・ポリシー</h2><span class="en">POLICY</span></div><div class="policy-box">'+(D.policy||"")+"</div></section></div>";
+}
+
+function router(){
+  if(needData())return;
+  const hash=location.hash||"#/";
+  const parts=hash.replace(/^#\//,"").split("/");
+  window.scrollTo(0,0);
+  if(parts[0]===""||parts[0]==="home")viewHome();
+  else if(parts[0]==="therapists")viewTherapists();
+  else if(parts[0]==="therapist"&&parts[1])viewTherapist(parts[1]);
+  else if(parts[0]==="schedule"){schedOffset=0;viewSchedule()}
+  else if(parts[0]==="price")viewPrice();
+  else if(parts[0]==="blog"){blogShown=30;blogFilter="";viewBlog()}
+  else if(parts[0]==="article"&&parts[1])viewArticle(parts[1]);
+  else if(parts[0]==="access")viewAccess();
+  else if(parts[0]==="recruit")viewRecruit();
+  else if(parts[0]==="policy")viewPolicy();
+  else viewHome();
+}
+window.addEventListener("hashchange",router);
+router();
+</script></script>
+</body>
+</html>
