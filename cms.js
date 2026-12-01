@@ -18,7 +18,14 @@ function cmsRich(value){
  }
  input.body.childNodes.forEach(n=>copy(n,output));return output.innerHTML;
 }
-function cmsUrl(value){try{const u=new URL(value);return u.protocol==='https:'?u.href:''}catch{return ''}}
+function cmsUrl(value){try{const u=new URL(value);if(u.protocol!=='https:')return '';
+ if(u.hostname==='3days-cms-bucket-prod.s3.amazonaws.com'){
+  const p=u.pathname,file=p.split('/').pop();
+  if(p.startsWith('/cms-content/1052/img/'))return 'media/'+file;
+  if(p.startsWith('/cms-content/1052/blog-img/')||p.includes('/django-summernote/'))return 'https://kazuki-shiga.github.io/miel-spa-blog/images/'+file;
+  if(file==='1ff94950-2017-4e08-a833-1e0e2f6f20a6.jpeg')return 'media/'+file;
+ }
+ return u.href}catch{return ''}}
 function cmsPlain(html){
  const doc=new DOMParser().parseFromString(String(html??''),'text/html');
  doc.querySelectorAll('script,style,template').forEach(el=>el.remove());
