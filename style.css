@@ -296,3 +296,6 @@ body.public-site{background:#050504 url('assets/gold-sparkle-background.png') ce
 .footer-sns{display:flex;justify-content:center;gap:14px}
 .footer-sns-btn{width:44px;height:44px;border-radius:50%;background:#fffaf2;border:1px solid #c6a36d;color:#22160e;display:inline-flex;align-items:center;justify-content:center}
 .footer-sns-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+/* brand SNS glyphs (2026-12-01): filled official marks, no stroke */
+.social svg.ic-brand,.footer-sns-btn svg.ic-brand{stroke:none;width:24px;height:24px}
