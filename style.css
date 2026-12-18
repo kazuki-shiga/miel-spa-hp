@@ -299,3 +299,7 @@ body.public-site{background:#050504 url('assets/gold-sparkle-background.png') ce
 
 /* brand SNS glyphs (2026-12-01): filled official marks, no stroke */
 .social svg.ic-brand,.footer-sns-btn svg.ic-brand{stroke:none;width:24px;height:24px}
+
+/* Recruit LP panels (2026-12-18) */
+.recruit-panels{display:grid;gap:16px;margin:8px 0 28px}
+.recruit-panels img{width:100%;height:auto;display:block;border-radius:8px}

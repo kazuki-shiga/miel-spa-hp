@@ -86,7 +86,8 @@ function recruit(){
  const qa=(r.qa||r.faq||[]);const questions=Array.isArray(qa)?qa.map((q,i)=>recruitSection(typeof q==='object'&&q?{...q,title:q.question||q.title}:q,i)).filter(Boolean):[];
  const sections=requirements.length?[...requirements,...income,...questions]:[...fallback,...income,...questions];
  const monthExample=!requirements.length&&legacy&&!income.length?`<section class="recruit-text"><h2>月収例</h2><p>月8日勤務で約28.8万円。既存の勤務例（6時間・接客3件で受取36,000円、オプション報酬込み）を月8日に換算した目安です。</p><p class="muted">実際の収入は勤務時間・施術件数・オプションなどで変動します。</p></section>`:'';
- return `<article class="wrap store-public recruit-public"><div class="page-title"><div class="eyebrow">RECRUIT</div><h1>セラピスト募集</h1><p>草津・大津で、あなたに合う働き方を。</p></div><h2>募集要項</h2>${sections.map(x=>`<section class="recruit-text"><h3>${H(x.title)}</h3><div class="cms-rich store-text">${x.html}</div></section>`).join('')||`<p class="empty">${siteExtrasLoaded?'募集条件は店舗へお問い合わせください。':'求人情報を読み込んでいます…'}</p>`}${monthExample}<a class="button" href="${H(cmsLine())}" target="_blank" rel="noopener noreferrer">LINEで問い合わせる</a></article>`;
+ const panels=['01','02','03','04','05','06','07','08','09'].map(n=>`<img src="assets/recruit/recruit-${n}.jpg" alt="MIEL SPA セラピスト募集" loading="lazy">`).join('');
+ return `<article class="wrap store-public recruit-public"><div class="page-title"><div class="eyebrow">RECRUIT</div><h1>セラピスト募集</h1><p>草津・大津で、あなたに合う働き方を。</p></div><div class="recruit-panels">${panels}</div><h2>募集要項</h2>${sections.map(x=>`<section class="recruit-text"><h3>${H(x.title)}</h3><div class="cms-rich store-text">${x.html}</div></section>`).join('')||`<p class="empty">${siteExtrasLoaded?'募集条件は店舗へお問い合わせください。':'求人情報を読み込んでいます…'}</p>`}${monthExample}<a class="button" href="${H(cmsLine())}" target="_blank" rel="noopener noreferrer">LINEで問い合わせる</a></article>`;
 }
 function syncStoreChrome(){
  const info=$('#footer-store-info');if(shop&&info)info.textContent='草津・大津 ｜ '+shop.hours;
