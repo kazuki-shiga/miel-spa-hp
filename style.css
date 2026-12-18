@@ -303,3 +303,6 @@ body.public-site{background:#050504 url('assets/gold-sparkle-background.png') ce
 /* Recruit LP panels (2026-12-18) */
 .recruit-panels{display:grid;gap:16px;margin:8px 0 28px}
 .recruit-panels img{width:100%;height:auto;display:block;border-radius:8px}
+.panel-wrap{position:relative;display:block}
+.panel-wrap img{width:100%;height:auto;display:block;border-radius:8px}
+.panel-line-link{position:absolute;left:6%;right:6%;top:85.5%;height:8%;border-radius:999px;cursor:pointer;-webkit-tap-highlight-color:transparent}
